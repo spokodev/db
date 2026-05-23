@@ -9,7 +9,7 @@ title: OrderByCallback
 type OrderByCallback<TContext> = (refs) => any;
 ```
 
-Defined in: [packages/db/src/query/builder/types.ts:410](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/types.ts#L410)
+Defined in: [packages/db/src/query/builder/types.ts:498](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/types.ts#L498)
 
 OrderByCallback - Type for orderBy clause callback functions
 

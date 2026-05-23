@@ -9,7 +9,7 @@ title: SelectObject
 type SelectObject<T> = T;
 ```
 
-Defined in: [packages/db/src/query/builder/types.ts:208](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/types.ts#L208)
+Defined in: [packages/db/src/query/builder/types.ts:277](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/types.ts#L277)
 
 SelectObject - Wrapper type for select clause objects
 

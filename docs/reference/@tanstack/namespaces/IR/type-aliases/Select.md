@@ -19,4 +19,5 @@ Defined in: [packages/db/src/query/ir.ts:34](https://github.com/TanStack/db/blob
   | Select
   | Aggregate<any>
   | IncludesSubquery
+  | ConditionalSelect
 ```

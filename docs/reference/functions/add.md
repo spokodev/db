@@ -9,7 +9,7 @@ title: add
 function add<T1, T2>(left, right): BinaryNumericReturnType<T1, T2>;
 ```
 
-Defined in: [packages/db/src/query/builder/functions.ts:354](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/functions.ts#L354)
+Defined in: [packages/db/src/query/builder/functions.ts:619](https://github.com/TanStack/db/blob/main/packages/db/src/query/builder/functions.ts#L619)
 
 ## Type Parameters
 
